@@ -1,5 +1,5 @@
 # 💫 About Me:
-	•	Full-Stack Developer focused on scalable web apps<br>	•	Skilled in JavaScript, Python, React, Node.js, and APIs<br>	•	Exploring Machine Learning, automation, and LLM-based tools<br>	•	Proficient in Git, GitHub, and version control<br>	•	Focused on clean code, performance, and learning
+	•	    🎓 B.Sc. Artificial Intelligence student at Deggendorf Institute of Technology 🇩🇪<br>	•	Skilled in Python, Java, SQL and exploring AI technologies<br>	•	Exploring Machine Learning, automation, and LLM-based tools<br>	•	    Generative AI, LLMs and AI-powered applications<br>	•	Focused on clean code, performance, and learning
 
 
 ## 🌐 Socials:
