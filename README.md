@@ -26,9 +26,9 @@
 ```typescript
 const spandan120406 = {
   github: "@spandan120406",
-  role: "✏️ your role",
-  aka: "Mewtwo, Tech Angel, Famous Baddie, Emily",
-  currently: "✏️ your currently",
+  role: " AI Engineer | Machine Learning Engineer",
+  aka: "Spandan, Sp,",
+  currently: "Student",
   interests: [
     "Consumer Technology",
     "AI & Creative Technology",
@@ -36,16 +36,10 @@ const spandan120406 = {
     "Onchain Products",
     "Neurotechnology"
   ],
-  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
+  languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English","Python"],
   philosophy: "Make useful things, then make them fun and fundable."
 };
 ```
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
 
 > nobody owns a fox.
 
@@ -69,7 +63,7 @@ const spandan120406 = {
 
 <br/><br/>
 
-<em>✏️ The tools you reach for, in a sentence.</em>
+<em>python is my go to language</em>
 
 </div>
 
@@ -81,13 +75,11 @@ const spandan120406 = {
 <tr>
 <td width="50%" valign="top">
 
-### claude-cursor-tips-for-creatives
+### personal-rag-assistant
 
-<em>✏️ Say this in your own words.</em>
 
 No terminal required.
 
-<em>✏️ Say this in your own words.</em>
 
 <a href="https://github.com/spandan120406?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
@@ -96,13 +88,9 @@ No terminal required.
 </td>
 <td width="50%" valign="top">
 
-### token-slayer
+### f1-dashboard
 
-<em>✏️ Say this in your own words.</em>
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
 
 <a href="https://github.com/spandan120406?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
@@ -113,13 +101,8 @@ No terminal required.
 <tr>
 <td width="50%" valign="top">
 
-### qonnek
+### fluid-ml
 
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
 
 <a href="https://github.com/spandan120406?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-A66CCD?style=for-the-badge&logo=github&logoColor=white" />
@@ -128,13 +111,8 @@ No terminal required.
 </td>
 <td width="50%" valign="top">
 
-### STTH-buildathon
+### brain-tumor-mri-demo
 
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
-
-<em>✏️ What you built and why it matters.</em>
 
 <a href="https://github.com/spandan120406?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_REPO-07050C?style=for-the-badge&logo=github&logoColor=white" />
@@ -145,7 +123,7 @@ No terminal required.
 </table>
 
 <details>
-<summary><b><em>✏️ What you built and why it matters.</em></b></summary>
+
 
 <br/>
 
@@ -157,7 +135,7 @@ No terminal required.
 
 **Wal-site**
 
-<em>✏️ What you built and why it matters.</em>
+
 
 [Explore repository](https://github.com/spandan120406?tab=repositories)
 
@@ -171,9 +149,7 @@ No terminal required.
 
 ### YAPPA
 
-<em>✏️ Say this in your own words.</em>
 
-<em>✏️ Say this in your own words.</em>
 
 <img src="https://img.shields.io/badge/STATUS-BUILDING-A66CCD?style=for-the-badge&labelColor=07050C" alt="Building" />
 
